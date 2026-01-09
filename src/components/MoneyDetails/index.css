@@ -1,0 +1,43 @@
+/* Write your CSS here */
+.MoneyDetails-container {
+  display: flex;
+  justify-content: space-around;
+  align-items: center;
+}
+.logo {
+  height: 80px;
+  width: 80px;
+}
+.cont-1 {
+  background-color: #ecfccb;
+  border-color: #84cc16;
+  display: flex;
+  justify-content: space-around;
+  align-items: center;
+  border-radius: 10px;
+  border-width: 1px;
+  border-style: solid;
+  width: 30%;
+}
+.cont-2 {
+  background-color: #cffafe;
+  border-color: #06b6d4;
+  display: flex;
+  justify-content: space-around;
+  align-items: center;
+  border-radius: 10px;
+  border-width: 1px;
+  border-style: solid;
+  width: 30%;
+}
+.cont-3 {
+  background-color: #ede9fe;
+  border-color: #7c3aed;
+  display: flex;
+  justify-content: space-around;
+  align-items: center;
+  border-radius: 10px;
+  border-width: 1px;
+  border-style: solid;
+  width: 30%;
+}
